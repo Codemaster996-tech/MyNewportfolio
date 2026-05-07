@@ -1,0 +1,9 @@
+{
+  "name": "meenakshi-sahu-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A simple, clean, and modern fresher portfolio website for Meenakshi Sahu.",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
